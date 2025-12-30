@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy New Year Vanshika ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: radial-gradient(circle, #1a0026, #000);
+            color: white;
+            text-align: center;
+            font-family: 'Segoe UI', sans-serif;
+            overflow: hidden;
+        }
+
+        h1 {
+            margin-top: 20px;
+            font-size: 40px;
+            color: hotpink;
+            text-shadow: 0 0 25px pink;
+        }
+
+        .photo img {
+            width: 260px;
+            border-radius: 25px;
+            box-shadow: 0 0 40px hotpink;
+            animation: heartbeat 2s infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .shayari {
+            margin: 15px 20px;
+            font-size: 18px;
+            line-height: 1.6;
+            color: #ffd6e8;
+            text-shadow: 0 0 10px pink;
+        }
+
+        canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+        }
+    </style>
+</head>
+<body>
+   <audio id="bgm" loop>
+    <source src="music.mp3" type="audio/mp3">
+</audio>
+
+<h1>❤️ Happy New Year Vanshika ❤️</h1>
+
+<div class="photo">
+    <img src="vanshika.jpg" alt="Vanshika">
+</div>
+
+<div class="shayari">
+    Naya saal ho, nayi baatein ho,<br>
+    par pyaar wahi purana ho ❤️<br>
+    Har muskaan tumhari meri wajah bane,<br>
+    Vanshika, ye saal bhi sirf tumhara ho ✨
+</div>
+
+<canvas id="fireworks"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
